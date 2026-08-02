@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Visual Studio
+.vs/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Generated reports
+output/
+
+# Raw data
+data/
+
+# Logs
+*.log
